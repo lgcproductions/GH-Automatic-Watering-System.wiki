@@ -4,9 +4,9 @@
 
 | Current Version|
 | :---: |
-| [**0.1**](https://github.com/lgcproductions/GH-Automatic-Watering-System) |
+| [**0.1**] |
 
 Welcome to the wiki!
 
-# [**Build Instructions**](https://github.com/lgcproductions/automatic_greenhouse_watering_system/wiki)
+# **Build Instructions**
 * [GPIO Wiring](GPIO)
