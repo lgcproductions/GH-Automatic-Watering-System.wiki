@@ -5,6 +5,19 @@
     cd GH-Automatic-Watering-System
     cd code
 
+#Required Modules
+There are a few modules required before the Greenhouse Watering System will function.
+
+##Moister Sensor
+ Simply run the following commands from an appropriate location (ex. "/home/pi"):
+   
+    git clone https://github.com/adafruit/Adafruit_Python_DHT.git
+    sudo apt-get update
+    sudo apt-get install build-essential python-dev python-openssl
+    cd Adafruit_Python_DHT
+    sudo python setup.py install
+
+
 #Auto Login Setup (optional)
 
 The first step is to enable the Pi to login automatically without requiring any user intervention. This step is optional.
