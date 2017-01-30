@@ -10,3 +10,4 @@ Welcome to the wiki!
 
 # **Build Instructions**
 * [GPIO Wiring](GPIO)
+* [Install](Install)
